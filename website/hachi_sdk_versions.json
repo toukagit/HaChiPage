@@ -1,164 +1,201 @@
-
-[{
+[
+  {
+    "sdk_version": "4.1.4",
+    "update_time": "2026-12-28",
+    "update_content": {
+      "zh": "1、修正 Adjust 会话成功、失败事件上报反置的问题：成功上报 `Adj_SessionSuccess`，失败上报 `Adj_SessionFail`。\n2、修复 Adjust 归因轮询遇到空结果时的空引用问题，成功获取归因后停止该轮轮询。\n3、应用重启后若需补报 Facebook 归因，未取得有效渠道时约 3 秒后重试一次。\n4、Firebase 依赖不可用或远端配置拉取失败时，若本地 `Initialization` 为 `\"0\"`，触发 Adjust 初始化流程。",
+      "en": "1. Fixed the issue where Adjust session success and failure event reporting were reversed: success now reports `Adj_SessionSuccess`, failure now reports `Adj_SessionFail`.\n2. Fixed the null reference issue when Adjust attribution polling encounters empty results, and stop the current round of polling once attribution is successfully obtained.\n3. If you need to re-submit Facebook attribution after the app restarts, retry once after approximately 3 seconds when no valid channel is obtained.\n4. When Firebase dependencies are unavailable or remote configuration fetch fails, if the local `Initialization` is `\"0\"`, trigger the Adjust initialization process."
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/4.1.4/HachiSdk_4.1.4_99268bf7.unitypackage"
+  },
+  {
     "sdk_version": "4.1.2",
     "update_time": "2026-07-29",
     "update_content": {
       "zh": "1、二次初始化SDK时直接返回初始化回调",
       "en": "1. Directly return the initialization callback when initializing the SDK for the second time."
-    },"download": "https://touka-pkg.oss-cn-beijing.aliyuncs.com/HachiSdk/4.1.2/HachiSdk_4.1.2_b4eb0399.unitypackage"
+    },
+    "download": "https://touka-pkg.oss-cn-beijing.aliyuncs.com/HachiSdk/4.1.2/HachiSdk_4.1.2_b4eb0399.unitypackage"
   },
-
-{
+  {
     "sdk_version": "4.1.1",
     "update_time": "2026-07-27",
     "update_content": {
       "zh": "1、支持Android target 36出包 \n 2、修复Android按home键关闭Admob广告后不给关闭回调问题",
       "en": "1. Support Android target 36 \n 2. Fixed the Android issue where the close callback is not triggered after Admob ad is closed by pressing the home key."
-    },"download": "https://touka-pkg.oss-cn-beijing.aliyuncs.com/HachiSdk/4.1.1/HachiSdk_4.1.1_e7f503ec.unitypackage"
+    },
+    "download": "https://touka-pkg.oss-cn-beijing.aliyuncs.com/HachiSdk/4.1.1/HachiSdk_4.1.1_e7f503ec.unitypackage"
   },
-
-
-{
+  {
     "sdk_version": "4.1.0",
     "update_time": "2026-06-22",
     "update_content": {
       "zh": "1、新增事件埋点",
       "en": "1. Added event tracking"
-    },"download": "https://touka-pkg.oss-cn-beijing.aliyuncs.com/HachiSdk/4.1.0/HachiSdk_4.1.0_0f6fd702.unitypackage"
-  },{
-        "sdk_version": "4.0.9",
-        "update_time": "2026-05-28",
-        "update_content": {
-          "zh": "1、修复Topon API找不到报错问题",
-          "en": "1. Fixed the issue where the Topon API could not be found and reported an error"
-        },"download": "https://touka-pkg.oss-cn-beijing.aliyuncs.com/HachiSdk/4.0.9/HachiSdk_4.0.9_b54f52c9.unitypackage"
-      },{
-        "sdk_version": "4.0.8",
-        "update_time": "2026-05-15",
-        "update_content": {
-          "zh": "1、更新ToponSdk v6.5.52",
-          "en": "1. Update ToponSdk v6.5.52"
-        },"download": "https://touka-pkg.oss-cn-beijing.aliyuncs.com/HachiSdk/4.0.8/HachiSdk_4.0.8_39b617ec.unitypackage"
-      },{
-        "sdk_version": "4.0.7",
-        "update_time": "2026-04-17",
-        "update_content": {
-          "zh": "1、修复admob Android平台获取不到价格问题 \n 2、Unity 6 适配：修复 AndroidJavaProxy 回调被 IL2CPP 裁剪的问题",
-          "en": "1. Fix the issue where Admob fails to obtain the price on the Android platform. \n 2. Unity 6 adaptation: Fixed the issue where the callback of AndroidJavaProxy was trimmed by IL2CPP"
-        },"download": "https://touka-pkg.oss-cn-beijing.aliyuncs.com/HachiSdk/4.0.7/HachiSdk_4.0.7_47c3bb43.unitypackage"
-      },{
-        "sdk_version": "4.0.3",
-        "update_time": "2025-10-28",
-        "update_content": {
-          "zh": "1、支持iOS出包",
-          "en": "1. Supports iOS packet output."
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/4.0.3/HachiSdk_4.0.3_1a668f6a.unitypackage"
-      },{
-        "sdk_version": "4.0.2",
-        "update_time": "2025-10-23",
-        "update_content": {
-          "zh": "1、新增RV_Button_Click事件上报",
-          "en": "1. New RV_Button_Click event reporting has been added"
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/4.0.2/HachiSdk_4.0.2_358a59ea.unitypackage"
-      },{
-        "sdk_version": "4.0.0",
-        "update_time": "2025-10-11",
-        "update_content": {
-          "zh": "1、代码重构",
-          "en": "1. code refactoring"
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/4.0.0/HachiSdk_4.0.0_400ed6b6.unitypackage"
-      },{
-        "sdk_version": "3.5.7",
-        "update_time": "2025-08-15",
-        "update_content": {
-          "zh": "1、更新topon&max SDK \n 2、支持Android target35出包",
-          "en": "1. Update topon&max SDK \n2. Support android target 35"
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.7/HachiSDK_3.5.7_9a59ccb7.unitypackage"
-      },{
-        "sdk_version": "3.5.6",
-        "update_time": "2025-05-08",
-        "update_content": {
-          "zh": "1、更新Adjust v5.3.0 \n 2、新增多语言翻译接口",
-          "en": "1. Update Adjust v5.3.0 \n2. Add multiple language translation interfaces"
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.6/HachiSDK_3.5.6_a9c2fcf.unitypackage"
-      },{
-        "sdk_version": "3.5.5",
-        "update_time": "2025-04-29",
-        "update_content": {
-          "zh": "1、播放插屏广告接口新增参数，可用于开发者自定义弹框后播放插屏",
-          "en": "1. A new parameter has been added to the interface for playing interstitial ads, which can now be used by developers to customize the playback of interstitial ads after pop-up boxes"
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.5/HachiSDK_3.5.5_ba6947ac.unitypackage"
-      },{
-        "sdk_version": "3.5.4",
-        "update_time": "2025-04-28",
-        "update_content": {
-          "zh": "1、更新ToponSdk v6.4.69 & MaxSdk v13.1.0",
-          "en": "1. Update ToponSdk v6.4.69 and MaxSdk v13.1.0"
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.4/HachiSDK_3.5.4_ba6947ac.unitypackage"
-      }, {
-        "sdk_version": "3.5.3",
-        "update_time": "2025-03-03",
-        "update_content": {
-          "zh": "1、Admob聚合在Unity主线程上触发广告事件",
-          "en": "1. The Admob Aggregation SDK triggers AD events on the Unity main thread"
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.3/HachiSDK_3.5.3_20c4c8fb.unitypackage"
-      }, 
-{
-        "sdk_version": "3.5.2",
-        "update_time": "2025-02-28",
-        "update_content": {
-          "zh": "1、更新ToponSdk",
-          "en": "1. Update ToponSdk"
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.2/HachiSDK_3.5.2_7f5500a9.unitypackage"
-      }, 
-{
-        "sdk_version": "3.5.0",
-        "update_time": "2025-02-19",
-        "update_content": {
-          "zh": "1、支持Admob聚合 \n 2、新增开屏广告",
-          "en": "1. support Admob aggregation \n 2. new App Open advertising"
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.0/HachiSDK_3.5.0_a1555c11.unitypackage"
-      },  
-{
-        "sdk_version": "3.2.2",
-        "update_time": "2025-02-12",
-        "update_content": {
-          "zh": "1、更新聚合SDK，Topon v6.4.39 & MAX v13.1.0",
-          "en": "1. Updated aggregation SDK, Topon v6.4.39 & MAX v13.1.0"
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.2.2/HachiSDK_3.2.2_857b025.unitypackage"
-      },    
-{
-        "sdk_version": "3.2.1",
-        "update_time": "2025-01-09",
-        "update_content": {
-          "zh": "1、修复关闭账号信息界面时回调不触发问题",
-          "en": "1. Fixed an issue where callback does not trigger when closing the account information screen"
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.2.1/HachiSDK_3.2.1_45d9f1b.unitypackage"
-      },
-{
-        "sdk_version": "3.2.0",
-        "update_time": "2025-01-08",
-        "update_content": {
-          "zh": "1、修改LevelEnter/LevelEnd接口level参数传入类型",
-          "en": "1. Change the incoming type of LevelEnter/LevelEnd interface level parameter."
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.2.0/HachiSDK_3.2.0_3f12122.unitypackage"
-      },
-{
-        "sdk_version": "3.1.9",
-        "update_time": "2024-12-16",
-        "update_content": {
-          "zh": "1、修复内购订阅类型商品在进程中过期/退订再次购买时，订阅查询接口返回信息不正确问题",
-          "en": "1. Fixed the issue that the information returned by the subscription query interface was incorrect when the in-purchase subscription type item was purchased again when it expired/unsubscribed during the process."
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.9/HachiSDK_3.1.9_6bb8c2e.unitypackage"
-      },
-    
+    },
+    "download": "https://touka-pkg.oss-cn-beijing.aliyuncs.com/HachiSdk/4.1.0/HachiSdk_4.1.0_0f6fd702.unitypackage"
+  },
+  {
+    "sdk_version": "4.0.9",
+    "update_time": "2026-05-28",
+    "update_content": {
+      "zh": "1、修复Topon API找不到报错问题",
+      "en": "1. Fixed the issue where the Topon API could not be found and reported an error"
+    },
+    "download": "https://touka-pkg.oss-cn-beijing.aliyuncs.com/HachiSdk/4.0.9/HachiSdk_4.0.9_b54f52c9.unitypackage"
+  },
+  {
+    "sdk_version": "4.0.8",
+    "update_time": "2026-05-15",
+    "update_content": {
+      "zh": "1、更新ToponSdk v6.5.52",
+      "en": "1. Update ToponSdk v6.5.52"
+    },
+    "download": "https://touka-pkg.oss-cn-beijing.aliyuncs.com/HachiSdk/4.0.8/HachiSdk_4.0.8_39b617ec.unitypackage"
+  },
+  {
+    "sdk_version": "4.0.7",
+    "update_time": "2026-04-17",
+    "update_content": {
+      "zh": "1、修复admob Android平台获取不到价格问题 \n 2、Unity 6 适配：修复 AndroidJavaProxy 回调被 IL2CPP 裁剪的问题",
+      "en": "1. Fix the issue where Admob fails to obtain the price on the Android platform. \n 2. Unity 6 adaptation: Fixed the issue where the callback of AndroidJavaProxy was trimmed by IL2CPP"
+    },
+    "download": "https://touka-pkg.oss-cn-beijing.aliyuncs.com/HachiSdk/4.0.7/HachiSdk_4.0.7_47c3bb43.unitypackage"
+  },
+  {
+    "sdk_version": "4.0.3",
+    "update_time": "2025-10-28",
+    "update_content": {
+      "zh": "1、支持iOS出包",
+      "en": "1. Supports iOS packet output."
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/4.0.3/HachiSdk_4.0.3_1a668f6a.unitypackage"
+  },
+  {
+    "sdk_version": "4.0.2",
+    "update_time": "2025-10-23",
+    "update_content": {
+      "zh": "1、新增RV_Button_Click事件上报",
+      "en": "1. New RV_Button_Click event reporting has been added"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/4.0.2/HachiSdk_4.0.2_358a59ea.unitypackage"
+  },
+  {
+    "sdk_version": "4.0.0",
+    "update_time": "2025-10-11",
+    "update_content": {
+      "zh": "1、代码重构",
+      "en": "1. code refactoring"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/4.0.0/HachiSdk_4.0.0_400ed6b6.unitypackage"
+  },
+  {
+    "sdk_version": "3.5.7",
+    "update_time": "2025-08-15",
+    "update_content": {
+      "zh": "1、更新topon&max SDK \n 2、支持Android target35出包",
+      "en": "1. Update topon&max SDK \n2. Support android target 35"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.7/HachiSDK_3.5.7_9a59ccb7.unitypackage"
+  },
+  {
+    "sdk_version": "3.5.6",
+    "update_time": "2025-05-08",
+    "update_content": {
+      "zh": "1、更新Adjust v5.3.0 \n 2、新增多语言翻译接口",
+      "en": "1. Update Adjust v5.3.0 \n2. Add multiple language translation interfaces"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.6/HachiSDK_3.5.6_a9c2fcf.unitypackage"
+  },
+  {
+    "sdk_version": "3.5.5",
+    "update_time": "2025-04-29",
+    "update_content": {
+      "zh": "1、播放插屏广告接口新增参数，可用于开发者自定义弹框后播放插屏",
+      "en": "1. A new parameter has been added to the interface for playing interstitial ads, which can now be used by developers to customize the playback of interstitial ads after pop-up boxes"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.5/HachiSDK_3.5.5_ba6947ac.unitypackage"
+  },
+  {
+    "sdk_version": "3.5.4",
+    "update_time": "2025-04-28",
+    "update_content": {
+      "zh": "1、更新ToponSdk v6.4.69 & MaxSdk v13.1.0",
+      "en": "1. Update ToponSdk v6.4.69 and MaxSdk v13.1.0"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.4/HachiSDK_3.5.4_ba6947ac.unitypackage"
+  },
+  {
+    "sdk_version": "3.5.3",
+    "update_time": "2025-03-03",
+    "update_content": {
+      "zh": "1、Admob聚合在Unity主线程上触发广告事件",
+      "en": "1. The Admob Aggregation SDK triggers AD events on the Unity main thread"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.3/HachiSDK_3.5.3_20c4c8fb.unitypackage"
+  },
+  {
+    "sdk_version": "3.5.2",
+    "update_time": "2025-02-28",
+    "update_content": {
+      "zh": "1、更新ToponSdk",
+      "en": "1. Update ToponSdk"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.2/HachiSDK_3.5.2_7f5500a9.unitypackage"
+  },
+  {
+    "sdk_version": "3.5.0",
+    "update_time": "2025-02-19",
+    "update_content": {
+      "zh": "1、支持Admob聚合 \n 2、新增开屏广告",
+      "en": "1. support Admob aggregation \n 2. new App Open advertising"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.5.0/HachiSDK_3.5.0_a1555c11.unitypackage"
+  },
+  {
+    "sdk_version": "3.2.2",
+    "update_time": "2025-02-12",
+    "update_content": {
+      "zh": "1、更新聚合SDK，Topon v6.4.39 & MAX v13.1.0",
+      "en": "1. Updated aggregation SDK, Topon v6.4.39 & MAX v13.1.0"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.2.2/HachiSDK_3.2.2_857b025.unitypackage"
+  },
+  {
+    "sdk_version": "3.2.1",
+    "update_time": "2025-01-09",
+    "update_content": {
+      "zh": "1、修复关闭账号信息界面时回调不触发问题",
+      "en": "1. Fixed an issue where callback does not trigger when closing the account information screen"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.2.1/HachiSDK_3.2.1_45d9f1b.unitypackage"
+  },
+  {
+    "sdk_version": "3.2.0",
+    "update_time": "2025-01-08",
+    "update_content": {
+      "zh": "1、修改LevelEnter/LevelEnd接口level参数传入类型",
+      "en": "1. Change the incoming type of LevelEnter/LevelEnd interface level parameter."
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.2.0/HachiSDK_3.2.0_3f12122.unitypackage"
+  },
+  {
+    "sdk_version": "3.1.9",
+    "update_time": "2024-12-16",
+    "update_content": {
+      "zh": "1、修复内购订阅类型商品在进程中过期/退订再次购买时，订阅查询接口返回信息不正确问题",
+      "en": "1. Fixed the issue that the information returned by the subscription query interface was incorrect when the in-purchase subscription type item was purchased again when it expired/unsubscribed during the process."
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.9/HachiSDK_3.1.9_6bb8c2e.unitypackage"
+  },
   {
     "sdk_version": "3.1.8",
     "update_time": "2024-12-10",
     "update_content": {
       "zh": "1、登录账号信息界面添加多语言设置接口",
       "en": "1. Add a multi-language setting interface to the login account information screen."
-    },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.8/HachiSDK_3.1.8_ff758ee.unitypackage"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.8/HachiSDK_3.1.8_ff758ee.unitypackage"
   },
   {
     "sdk_version": "3.1.7",
@@ -166,251 +203,270 @@
     "update_content": {
       "zh": "1、LevelEnd 兼容extroInfo不能传空问题",
       "en": "1. Fixed the LevelEnd event error."
-    },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.7/HachiSDK_3.1.7_9db0247.unitypackage"
-  },{
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.7/HachiSDK_3.1.7_9db0247.unitypackage"
+  },
+  {
     "sdk_version": "3.1.6",
     "update_time": "2024-12-03",
     "update_content": {
       "zh": "1、修复SDK内部事件上报问题",
       "en": "1. Fixed SDK internal event reporting issues."
-    },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.6/HachiSDK_3.1.6_2b796c4.unitypackage"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.6/HachiSDK_3.1.6_2b796c4.unitypackage"
   },
-{
+  {
     "sdk_version": "3.1.5",
     "update_time": "2024-11-29",
     "update_content": {
       "zh": "1、优化SDK内部事件上报",
       "en": "1. Optimize SDK internal event reporting"
-    },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.5/HachiSDK_3.1.5_b17f8aa.unitypackage"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.5/HachiSDK_3.1.5_b17f8aa.unitypackage"
   },
-{
+  {
     "sdk_version": "3.1.4",
     "update_time": "2024-11-28",
     "update_content": {
       "zh": "1、新增已购订阅商品信息查询接口",
       "en": "1. Added the interface for querying information about purchased and subscribed products"
-    },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.4/HachiSDK_3.1.4_2c3d3ff.unitypackage"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.4/HachiSDK_3.1.4_2c3d3ff.unitypackage"
   },
-    {
+  {
     "sdk_version": "3.1.1",
     "update_time": "2024-10-16",
     "update_content": {
       "zh": "1、修复Facebook回传数据报错问题 \n 2、修复在线参数获取事件重复上报、部分事件eventname不合法问题",
       "en": "1. Fix Sdk crash issue"
-    },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.1/HachiSDK_3.1.1_557eabc.unitypackage"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.1.1/HachiSDK_3.1.1_557eabc.unitypackage"
   },
-
-    {
+  {
     "sdk_version": "3.0.9",
     "update_time": "2024-10-12",
     "update_content": {
       "zh": "1、修复h5广告重复初始化firebase问题 \n 2、修复topon广告回调不在主线程执行问题 \n 3、归因信息回传新增Facebook数据",
       "en": "1. Fixed h5 AD duplicate initialization firebase issue \n 2. AFixed topon AD callbacks not executing on the main thread \n 3. Attributing information back added Facebook data"
-    },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.9/HachiSDK_3.0.9_9307dfc.unitypackage"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.9/HachiSDK_3.0.9_9307dfc.unitypackage"
   },
-    {
-        "sdk_version": "3.0.8",
-        "update_time": "2024-09-26",
-        "update_content": {
-          "zh": "1、修复 Unity Editor 登录报错问题 \n 2、新增 Admob 折叠 Banner",
-          "en": "1. Fix Unity Editor login failure \n 2. Add Admob fold banner"
-        },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.8/HachiSDK_3.0.8_99cc063.unitypackage"
-      },
-    {
+  {
+    "sdk_version": "3.0.8",
+    "update_time": "2024-09-26",
+    "update_content": {
+      "zh": "1、修复 Unity Editor 登录报错问题 \n 2、新增 Admob 折叠 Banner",
+      "en": "1. Fix Unity Editor login failure \n 2. Add Admob fold banner"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.8/HachiSDK_3.0.8_99cc063.unitypackage"
+  },
+  {
     "sdk_version": "3.0.7",
     "update_time": "2024-09-10",
     "update_content": {
       "zh": "1、修复断网重连后同一个商品无法再次购买问题",
       "en": "1. Fixed the problem that the same item cannot be purchased again after the network is disconnected"
-    },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.7/HachiSDK_3.0.7_f7ddd75.unitypackage"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.7/HachiSDK_3.0.7_f7ddd75.unitypackage"
   },
-    {
+  {
     "sdk_version": "3.0.6",
     "update_time": "2024-09-06",
     "update_content": {
       "zh": "1、添加IAP初始化回调 \n 2、购买回调添加购买状态码 \n 3、优化H5 Ads埋点",
       "en": "1. Add IAP initialization callback \n 2. Purchase callback add purchase status code \n 3. Optimize the H5 Ads burial point"
-    },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.6/HachiSDK_3.0.6_930e44e.unitypackage"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.6/HachiSDK_3.0.6_930e44e.unitypackage"
   },
-    {
+  {
     "sdk_version": "3.0.5",
     "update_time": "2024-07-29",
     "update_content": {
       "zh": "1、修复Unity Iap插件新版本打包失败问题",
       "en": "1.Fix for Unity Iap plugin new version packaging failure"
-    },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.5/HachiSDK_3.0.5_210b7ff.unitypackage"
+    },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.5/HachiSDK_3.0.5_210b7ff.unitypackage"
   },
-    {
-      "sdk_version": "3.0.4",
-      "update_time": "2024-07-18",
-      "update_content": {
-        "zh": "1、修复H5广告展示时切后台回来不给回调问题 \n 2、打开账号登录界面登录类型兼容auto",
-        "en": "1.Fixed H5 AD display when the background cut back does not give callback issue.\n 2.Open the account login page Login type compatible with auto."
-      },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.4/HachiSDK_3.0.4_864ce9b.unitypackage"
+  {
+    "sdk_version": "3.0.4",
+    "update_time": "2024-07-18",
+    "update_content": {
+      "zh": "1、修复H5广告展示时切后台回来不给回调问题 \n 2、打开账号登录界面登录类型兼容auto",
+      "en": "1.Fixed H5 AD display when the background cut back does not give callback issue.\n 2.Open the account login page Login type compatible with auto."
     },
-    {
-      "sdk_version": "3.0.3",
-      "update_time": "2024-07-16",
-      "update_content": {
-        "zh": "1、修复在初始化SDK后立即调用登录接口报错问题",
-        "en": "1.Fixed an error when calling the login interface after initializing the SDK."
-      },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.3/HachiSDK_3.0.3_a01fbba.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.4/HachiSDK_3.0.4_864ce9b.unitypackage"
+  },
+  {
+    "sdk_version": "3.0.3",
+    "update_time": "2024-07-16",
+    "update_content": {
+      "zh": "1、修复在初始化SDK后立即调用登录接口报错问题",
+      "en": "1.Fixed an error when calling the login interface after initializing the SDK."
     },
-    {
-      "sdk_version": "3.0.2",
-      "update_time": "2024-07-12",
-      "update_content": {
-        "zh": "1、修复断网登录失败清空本地userID问题",
-        "en": "1.Fixed the problem that the local userID failed to be cleared."
-      },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.2/HachiSDK_3.0.2_71c583e.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.3/HachiSDK_3.0.3_a01fbba.unitypackage"
+  },
+  {
+    "sdk_version": "3.0.2",
+    "update_time": "2024-07-12",
+    "update_content": {
+      "zh": "1、修复断网登录失败清空本地userID问题",
+      "en": "1.Fixed the problem that the local userID failed to be cleared."
     },
-    {
-      "sdk_version": "3.0.1",
-      "update_time": "2024-07-10",
-      "update_content": {
-        "zh": "1、新增登录账号信息界面",
-        "en": "1.Added the login account information page"
-      },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.1/HachiSDK_3.0.1_5764f64.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.2/HachiSDK_3.0.2_71c583e.unitypackage"
+  },
+  {
+    "sdk_version": "3.0.1",
+    "update_time": "2024-07-10",
+    "update_content": {
+      "zh": "1、新增登录账号信息界面",
+      "en": "1.Added the login account information page"
     },
-    {
-      "sdk_version": "3.0.0",
-      "update_time": "2024-07-05",
-      "update_content": {
-        "zh": "1、推送权限改为主动获取 \n 2、更新 Max/Topon 三方广告源 \n 3、IAP启动补单逻辑改为主动调用 \n4、支持Unity2022.3及以前版本出Android34包 \n5、移除 HCIVPositionName/HCRVPositionName接口，只支持传string，开发者需自定义枚举转string传入",
-        "en": "1.Push permission changed to active access \n 2.Update Max/Topon tripartite AD feed \n3.IAP start replenishment logic is changed to active call \n4.Support for Unity2022.3 and earlier versions of Android34 package \n5.Remove HCIVPositionName/HCRVPositionName interface, only support string, developers need to turn the string into a custom enumeration"
-      },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.0/HCSDK_3.0.0_18ea0d0.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.1/HachiSDK_3.0.1_5764f64.unitypackage"
+  },
+  {
+    "sdk_version": "3.0.0",
+    "update_time": "2024-07-05",
+    "update_content": {
+      "zh": "1、推送权限改为主动获取 \n 2、更新 Max/Topon 三方广告源 \n 3、IAP启动补单逻辑改为主动调用 \n4、支持Unity2022.3及以前版本出Android34包 \n5、移除 HCIVPositionName/HCRVPositionName接口，只支持传string，开发者需自定义枚举转string传入",
+      "en": "1.Push permission changed to active access \n 2.Update Max/Topon tripartite AD feed \n3.IAP start replenishment logic is changed to active call \n4.Support for Unity2022.3 and earlier versions of Android34 package \n5.Remove HCIVPositionName/HCRVPositionName interface, only support string, developers need to turn the string into a custom enumeration"
     },
-    {
-      "sdk_version": "2.3.5",
-      "update_time": "2024-06-26",
-      "update_content": {
-        "zh": "1、新增推送功能 \n 2、Android平台修复ReviewException转换异常崩溃问题",
-        "en": "1.new push notification function \n 2.Android platform to fix the ReviewException conversion exception crash problem"
-      },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.3.5/HCSDK_2.3.5_57a32d5.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/3.0.0/HCSDK_3.0.0_18ea0d0.unitypackage"
+  },
+  {
+    "sdk_version": "2.3.5",
+    "update_time": "2024-06-26",
+    "update_content": {
+      "zh": "1、新增推送功能 \n 2、Android平台修复ReviewException转换异常崩溃问题",
+      "en": "1.new push notification function \n 2.Android platform to fix the ReviewException conversion exception crash problem"
     },
-    {
-      "sdk_version": "2.3.4",
-      "update_time": "2024-06-20",
-      "update_content": {
-        "zh": "1、移除Adjust imei文件",
-        "en": "1.Remove the Adjust imei file"
-      },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.3.4/HCSDK_2.3.4_8773ad0.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.3.5/HCSDK_2.3.5_57a32d5.unitypackage"
+  },
+  {
+    "sdk_version": "2.3.4",
+    "update_time": "2024-06-20",
+    "update_content": {
+      "zh": "1、移除Adjust imei文件",
+      "en": "1.Remove the Adjust imei file"
     },
-    {
-      "sdk_version": "2.3.3",
-      "update_time": "2024-06-19",
-      "update_content": {
-        "zh": "1、修复Android打包报错问题",
-        "en": "1.Fixed Android packaging error"
-      },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.3.3/HCSDK_2.3.3_bf14994.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.3.4/HCSDK_2.3.4_8773ad0.unitypackage"
+  },
+  {
+    "sdk_version": "2.3.3",
+    "update_time": "2024-06-19",
+    "update_content": {
+      "zh": "1、修复Android打包报错问题",
+      "en": "1.Fixed Android packaging error"
     },
-    {
-      "sdk_version": "2.3.2",
-      "update_time": "2024-06-16",
-      "update_content": {
-        "zh": "1、新增smaato/moloco/verve/bigo广告源 \n2、新增Adjust SDK 签名功能\n3、新增Adjust/Firebase 收益上报分离 \n4、新增敏感词接口\n 5、优化H5广告",
-        "en": "1.Added smaato/moloco/verve/bigo AD feed \n2.Added the Adjust SDK signing function \n3.New Adjust/Firebase revenue reporting separation \n4.Added sensitive word interfaces \n5.Optimize H5 advertising"
-      },"download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.3.2/HCSDK_2.3.2_6e83983.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.3.3/HCSDK_2.3.3_bf14994.unitypackage"
+  },
+  {
+    "sdk_version": "2.3.2",
+    "update_time": "2024-06-16",
+    "update_content": {
+      "zh": "1、新增smaato/moloco/verve/bigo广告源 \n2、新增Adjust SDK 签名功能\n3、新增Adjust/Firebase 收益上报分离 \n4、新增敏感词接口\n 5、优化H5广告",
+      "en": "1.Added smaato/moloco/verve/bigo AD feed \n2.Added the Adjust SDK signing function \n3.New Adjust/Firebase revenue reporting separation \n4.Added sensitive word interfaces \n5.Optimize H5 advertising"
     },
-    {
-      "sdk_version": "2.3.1",
-      "update_time": "2024-06-07",
-      "update_content": {
-        "zh": "1、修复unity2021.3.28+ SDK版本Android打包失败 \n2、Google登录无Google框架时使用游客登录\n3、新增iOS/Android内购连续续订功能 \n4、更新Adjust/数数/Firebase SDK\n 5、升级Unity IAP 插件4.9.4->4.12.0",
-        "en": "1.Fixed unity2021.3.28+ SDK version android packaging failure \n2.Google Login Use Visitor login when there is no Google framework \n3.Added continuous renewal function for iOS/Android in-app purchases \n4.Update the Adjust/TD/Firebase SDK \n5.Upgrade Unity IAP plugin 4.9.4->4.11.0"
-      },
-      "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.3.1/HCSDK_2.3.1_40b0d93.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.3.2/HCSDK_2.3.2_6e83983.unitypackage"
+  },
+  {
+    "sdk_version": "2.3.1",
+    "update_time": "2024-06-07",
+    "update_content": {
+      "zh": "1、修复unity2021.3.28+ SDK版本Android打包失败 \n2、Google登录无Google框架时使用游客登录\n3、新增iOS/Android内购连续续订功能 \n4、更新Adjust/数数/Firebase SDK\n 5、升级Unity IAP 插件4.9.4->4.12.0",
+      "en": "1.Fixed unity2021.3.28+ SDK version android packaging failure \n2.Google Login Use Visitor login when there is no Google framework \n3.Added continuous renewal function for iOS/Android in-app purchases \n4.Update the Adjust/TD/Firebase SDK \n5.Upgrade Unity IAP plugin 4.9.4->4.11.0"
     },
-    {
-      "sdk_version": "2.3.0",
-      "update_time": "2024-05-31",
-      "update_content": {
-        "zh": "1、新增H5广告 \n2、优化iOS Google 绑定接口\n3、移除 Facebook 默认相关ID \n4、增加隐私跳转web接口\n5、优化iOS native 布局\n 6、新增删除全部SDK文件功能",
-        "en": "1.add H5 ads \n2.optimize iOS Google bidding interface \n3.remove Facebook default related ID \n4.add privacy jump web interface \n5.optimize iOS native layout \n6.add delete all SDK file function"
-      },
-      "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.3.0/HCSDK_2.3.0_4ea9e85.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.3.1/HCSDK_2.3.1_40b0d93.unitypackage"
+  },
+  {
+    "sdk_version": "2.3.0",
+    "update_time": "2024-05-31",
+    "update_content": {
+      "zh": "1、新增H5广告 \n2、优化iOS Google 绑定接口\n3、移除 Facebook 默认相关ID \n4、增加隐私跳转web接口\n5、优化iOS native 布局\n 6、新增删除全部SDK文件功能",
+      "en": "1.add H5 ads \n2.optimize iOS Google bidding interface \n3.remove Facebook default related ID \n4.add privacy jump web interface \n5.optimize iOS native layout \n6.add delete all SDK file function"
     },
-    {
-      "sdk_version": "2.2.9",
-      "update_time": "2024-05-27",
-      "update_content": {
-        "zh": "1、更新 Max/Facebook SDK \n2、iOS平台增加 GameCenter 登录\n3、新增Debug面板",
-        "en": "1.Update Max/Facebook SDK. \n2.Added GameCenter login for iOS. \n3. Add debug menu."
-      },
-      "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.9/HCSDK_2.2.9_ee23e96.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.3.0/HCSDK_2.3.0_4ea9e85.unitypackage"
+  },
+  {
+    "sdk_version": "2.2.9",
+    "update_time": "2024-05-27",
+    "update_content": {
+      "zh": "1、更新 Max/Facebook SDK \n2、iOS平台增加 GameCenter 登录\n3、新增Debug面板",
+      "en": "1.Update Max/Facebook SDK. \n2.Added GameCenter login for iOS. \n3. Add debug menu."
     },
-    {
-      "sdk_version": "2.2.8",
-      "update_time": "2024-05-09",
-      "update_content": {
-        "zh": "1、修复插屏与激励视频广告时间间隔不生效问题 \n2、安卓平台增加 Google Play Games Services 登录",
-        "en": "1.Fixed an issue where the interstitial and rewardVideo AD intervals did not take effect \n2.Added Google Play Games Services login for Android"
-      },
-      "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.8/HCSDK_2.2.8_989fdee.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.9/HCSDK_2.2.9_ee23e96.unitypackage"
+  },
+  {
+    "sdk_version": "2.2.8",
+    "update_time": "2024-05-09",
+    "update_content": {
+      "zh": "1、修复插屏与激励视频广告时间间隔不生效问题 \n2、安卓平台增加 Google Play Games Services 登录",
+      "en": "1.Fixed an issue where the interstitial and rewardVideo AD intervals did not take effect \n2.Added Google Play Games Services login for Android"
     },
-    {
-      "sdk_version": "2.2.7",
-      "update_time": "2024-04-24",
-      "update_content": {
-        "zh": "1、支持TopOn/Max双聚合 \n2、支持Firebase ABTest\n3、支持Google DMA 许可策略 \n4、更新 Adjust/Facebook SDK",
-        "en": "1.Supports TopOn/Max dual aggregation \n2.Firebase ABTest is supported. \n3.Support for Google DMA licensing policies. \n 4. Update Adjust/Facebook SDK."
-      },
-      "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.7/HCSDK_2.2.7_b640b3a.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.8/HCSDK_2.2.8_989fdee.unitypackage"
+  },
+  {
+    "sdk_version": "2.2.7",
+    "update_time": "2024-04-24",
+    "update_content": {
+      "zh": "1、支持TopOn/Max双聚合 \n2、支持Firebase ABTest\n3、支持Google DMA 许可策略 \n4、更新 Adjust/Facebook SDK",
+      "en": "1.Supports TopOn/Max dual aggregation \n2.Firebase ABTest is supported. \n3.Support for Google DMA licensing policies. \n 4. Update Adjust/Facebook SDK."
     },
-    {
-      "sdk_version": "2.2.6",
-      "update_time": "2024-04-10",
-      "update_content": {
-        "zh": "1、激励视频没准备好时允许游戏传入提示文字 \n2、网络断开时补单逻辑优化\n3、新增激励视频/插屏展示接口，允许传string 表示点位",
-        "en": "1.The reward video is not ready to allow the game to pass prompt text. \n2.Optimization of internal purchase replenishment logic when the network is disconnected. \n3.The new reward video/interstitial show interface, allowing string to represent the pos."
-      },
-      "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.6/HCSDK_2.2.6_6fda461.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.7/HCSDK_2.2.7_b640b3a.unitypackage"
+  },
+  {
+    "sdk_version": "2.2.6",
+    "update_time": "2024-04-10",
+    "update_content": {
+      "zh": "1、激励视频没准备好时允许游戏传入提示文字 \n2、网络断开时补单逻辑优化\n3、新增激励视频/插屏展示接口，允许传string 表示点位",
+      "en": "1.The reward video is not ready to allow the game to pass prompt text. \n2.Optimization of internal purchase replenishment logic when the network is disconnected. \n3.The new reward video/interstitial show interface, allowing string to represent the pos."
     },
-    {
-      "sdk_version": "2.2.5",
-      "update_time": "2024-04-02",
-      "update_content": {
-        "zh": "1、优化Admob（Android)初始化/请求",
-        "en": "1.Optimize Admob (Android) initialization/request."
-      },
-      "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.5/HCSDK_2.2.5_6b34e92.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.6/HCSDK_2.2.6_6fda461.unitypackage"
+  },
+  {
+    "sdk_version": "2.2.5",
+    "update_time": "2024-04-02",
+    "update_content": {
+      "zh": "1、优化Admob（Android)初始化/请求",
+      "en": "1.Optimize Admob (Android) initialization/request."
     },
-    {
-      "sdk_version": "2.2.4",
-      "update_time": "2024-03-25",
-      "update_content": {
-        "zh": "1、日志开关通过在线参数控制\n2、修复json序列化问题\n3、新增数数上报参数",
-        "en": "1.Log switch controls \n2.through online parameters, fixes json serialization problems \n3.adds ThinkingData reporting parameters."
-      },
-      "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.4/HCSDK_2.2.4_7ef2c52.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.5/HCSDK_2.2.5_6b34e92.unitypackage"
+  },
+  {
+    "sdk_version": "2.2.4",
+    "update_time": "2024-03-25",
+    "update_content": {
+      "zh": "1、日志开关通过在线参数控制\n2、修复json序列化问题\n3、新增数数上报参数",
+      "en": "1.Log switch controls \n2.through online parameters, fixes json serialization problems \n3.adds ThinkingData reporting parameters."
     },
-    {
-      "sdk_version": "2.2.3",
-      "update_time": "2024-03-19",
-      "update_content": {
-        "zh": "1、优化激励视频广告，无激励视频时由插屏广告替补",
-        "en": "1.Optimize reward video ads, and replace them with interstitials when there is no reward video."
-      },
-      "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.3/HCSDK_2.2.3_cbe60c5.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.4/HCSDK_2.2.4_7ef2c52.unitypackage"
+  },
+  {
+    "sdk_version": "2.2.3",
+    "update_time": "2024-03-19",
+    "update_content": {
+      "zh": "1、优化激励视频广告，无激励视频时由插屏广告替补",
+      "en": "1.Optimize reward video ads, and replace them with interstitials when there is no reward video."
     },
-    {
-      "sdk_version": "2.2.2",
-      "update_time": "2024-03-11",
-      "update_content": {
-        "zh": "1、修复插屏间隔问题",
-        "en": "1.Fixed the interstitial ad spacing issue."
-      },
-      "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.2/HCSDK_2.2.2_87deecd.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.3/HCSDK_2.2.3_cbe60c5.unitypackage"
+  },
+  {
+    "sdk_version": "2.2.2",
+    "update_time": "2024-03-11",
+    "update_content": {
+      "zh": "1、修复插屏间隔问题",
+      "en": "1.Fixed the interstitial ad spacing issue."
     },
-    {
-      "sdk_version": "2.2.1",
-      "update_time": "2024-03-11",
-      "update_content": {
-        "zh": "1、添加关卡相关事件",
-        "en": "1.Add level related events."
-      },
-      "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.1/HCSDK_2.2.1_169fb08.unitypackage"
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.2/HCSDK_2.2.2_87deecd.unitypackage"
+  },
+  {
+    "sdk_version": "2.2.1",
+    "update_time": "2024-03-11",
+    "update_content": {
+      "zh": "1、添加关卡相关事件",
+      "en": "1.Add level related events."
     },
+    "download": "https://touka-artifacts.oss-cn-beijing.aliyuncs.com/TKG%20%E5%8F%91%E8%A1%8C%E6%8A%80%E6%9C%AF/Hachi%20SDK/Unity/2.2.1/HCSDK_2.2.1_169fb08.unitypackage"
+  },
   {
     "sdk_version": "2.2.0",
     "update_time": "2024-02-29",
